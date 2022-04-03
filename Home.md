@@ -5,6 +5,9 @@ GitHub Actionsの調査結果を本Wiki記載する。
 ## References
 https://docs.github.com/ja/actions
 
+### GitHub Actions 文法一覧
+https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions
+
 ## REST API でワークフローをトリガーする
 [Create a repository dispatch event](https://docs.github.com/en/rest/reference/repos#create-a-repository-dispatch-event)
 
